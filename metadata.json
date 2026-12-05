@@ -1,0 +1,6 @@
+{
+  "name": "SmartDocs CivicVerify",
+  "description": "AI-powered supplier invoice extraction, deterministic Decimal financial validation, multi-level duplicate payment detection, and human-in-the-loop verification for city council accounts payable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
